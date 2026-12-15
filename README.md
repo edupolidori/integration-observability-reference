@@ -36,6 +36,12 @@ pytest
 Running `main.py` also writes the generated notifications to
 `notifications.csv`.
 
+## Scope and Limitations
+
+This project is an educational reference implementation, not a production-ready monitoring platform.
+Notifications are generated as structured records and exported to CSV. Production deployments would require additional capabilities, including notification delivery, persistent configuration management, scheduling tolerance, deduplication, access controls, and incident-management integration.
+The anomaly-detection examples demonstrate retrospective analysis using synthetic execution data. Production use would require validated historical baselines, evaluation on separate data, and calibration of false-positive rates.
+
 ## Notes
 
 All code and data are generic and synthetic, developed independently. Parts of
