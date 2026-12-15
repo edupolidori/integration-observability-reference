@@ -11,7 +11,11 @@ def evaluate_rules(configs, runs, rules, start, end):
 
     for rule in rules.itertuples(index=False):
         iid = rule.integration_id
-        integration_runs = runs[runs["integration_id"] == iid]
+        integration_runs = runs[
+            (runs["integration_id"] == iid)
+            & (runs["scheduled_at"] >= start)
+            & (runs["scheduled_at"] < end)
+        ]
 
         if rule.rule_type == "error":
             for execution in integration_runs[
