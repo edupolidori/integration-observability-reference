@@ -16,7 +16,7 @@ cross-system data flow.
 
 - Synthetic data generator (no real or proprietary data)
 - Rule engine: `skipped`, `sla_breach`, `error`
-- Anomaly detection: robust z-score per integration and hour of day
+- Anomaly detection: robust z-score per integration and hour of day, and Isolation Forest using relative execution duration and hour of day.
 
 ## Run
 
