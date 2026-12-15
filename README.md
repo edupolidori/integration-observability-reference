@@ -18,6 +18,13 @@ cross-system data flow.
 - Rule engine: `skipped`, `sla_breach`, `error`
 - Anomaly detection: robust z-score per integration and hour of day, and Isolation Forest using relative execution duration and hour of day.
 
+## Application to Electric Utility Information Systems
+
+Electric distribution utilities often rely on scheduled integrations between geographic information systems (GIS), asset management platforms, outage management systems (OMS), and operational reporting applications.
+Missed executions, delayed processing, and integration errors may result in stale or incomplete information in downstream systems.
+This reference implementation demonstrates a reusable monitoring pattern that can be adapted to such environments without requiring replacement of the underlying legacy platforms.
+The examples use exclusively synthetic data and are intended to illustrate architectural principles rather than represent a production deployment at an electric utility.
+
 ## Run
 
 ```bash
